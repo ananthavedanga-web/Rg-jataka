@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ಶ್ರೀ ಕುಲದೇವತಾ ಪ್ರಸನ್ನ — ಜಾತಕ</title>
+<style>
+:root{--gold:#a77b28;--cream:#fbf7ed;--ink:#332719}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Sans Kannada",Arial,sans-serif}
+header{text-align:center;padding:25px 14px 18px;background:linear-gradient(120deg,#fffaf0,#f1e2bd);border-bottom:2px solid var(--gold)}
+h1{font-size:25px;margin:0;color:#805b19}header p{margin:8px 0 0}
+main{max-width:900px;margin:24px auto;padding:0 14px}.panel{background:white;border:1px solid #dfc995;border-radius:14px;padding:20px;margin-bottom:18px;box-shadow:0 4px 16px #5d45100d}
+h2{font-size:19px;color:#805b19;margin:0 0 16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-size:14px;margin-bottom:6px}input,select{width:100%;padding:11px;border:1px solid #cbb98f;border-radius:8px;font:inherit;background:#fffdf8}
+.contact-input{margin:0 0 10px;background:#fffdf8}.contact label{margin:8px 0 5px;font-weight:600}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}button{border:0;border-radius:9px;padding:12px 18px;background:#91681e;color:white;font:inherit;cursor:pointer}button.secondary{background:#eee4ce;color:#493716}
+.note{font-size:13px;color:#6c5c42;line-height:1.6}
+#report{display:none}.page{background:#fffdf7;border:1px solid #d7c18e;padding:28px;margin:18px auto;min-height:720px;max-width:800px;page-break-after:always;position:relative}
+.page h2{text-align:center;border-bottom:1px solid #d7c18e;padding-bottom:12px}.cover{text-align:center;display:flex;flex-direction:column;justify-content:space-between}.invocation{font-size:28px;color:#805b19;margin-top:35px}.navagraha{font-size:42px;margin:40px 0}.contact{border:1px solid #c8ad70;padding:18px;text-align:left;line-height:2;max-width:470px;margin:0 auto;width:100%}.placeholder{border:1px dashed #c9b783;padding:18px;border-radius:8px;min-height:120px;line-height:1.8}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.page{padding:18px;min-height:650px}}
+@media print{body{background:white}header,main>.panel,.actions{display:none!important}#report{display:block!important}.page{border:0;margin:0;max-width:none;min-height:96vh;box-shadow:none}.contact-input{border:0;border-bottom:1px solid #c8ad70;border-radius:0;padding:5px 0;background:transparent}}
+</style>
+</head>
+<body>
+<header><h1>ಶ್ರೀ ಕುಲದೇವತಾ ಪ್ರಸನ್ನ</h1><p>ಜಾತಕ ವರದಿ ತಯಾರಿಕೆ</p></header>
+<main>
+<section class="panel">
+<h2>ಜನ್ಮ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ</h2>
+<div class="grid">
+<div><label>ಹೆಸರು / Name</label><input id="name" placeholder="ಗ್ರಾಹಕರ ಹೆಸರು"></div>
+<div><label>ಲಿಂಗ / Gender</label><select id="gender"><option value="">ಆಯ್ಕೆಮಾಡಿ</option><option>ಪುರುಷ</option><option>ಸ್ತ್ರೀ</option><option>ಇತರೆ</option></select></div>
+<div><label>ಜನ್ಮ ದಿನಾಂಕ / Date of birth</label><input id="dob" type="date"></div>
+<div><label>ಜನ್ಮ ಸಮಯ / Time of birth</label><input id="tob" type="time"></div>
+<div><label>ಜನ್ಮ ಸ್ಥಳ / Birth place</label><input id="place" placeholder="ಊರು, ಜಿಲ್ಲೆ, ರಾಜ್ಯ"></div>
+<div><label>ಭಾಷೆ / Language</label><select id="lang"><option>ಕನ್ನಡ</option><option>English</option><option>ಕನ್ನಡ + English</option></select></div>
+</div>
+<p class="note">ಇದು ಜಾತಕ ವರದಿಯ ವಿನ್ಯಾಸ ಮಾದರಿ ಮಾತ್ರ. ನಿಖರ ಲಗ್ನ, ಗ್ರಹಸ್ಥಿತಿ, ನವಾಂಶ ಮತ್ತು ದಶೆಗಳನ್ನು ಲೆಕ್ಕಿಸಲು ಪರಿಶೀಲಿತ ಜ್ಯೋತಿಷ್ಯ ಗಣನಾ ಎಂಜಿನ್ ಇನ್ನೂ ಜೋಡಿಸಬೇಕಿದೆ.</p>
+<div class="actions"><button onclick="makeReport()">10 ಪುಟಗಳ ವರದಿ ಮಾದರಿ ತಯಾರಿಸಿ</button><button class="secondary" onclick="window.print()">PDF ಆಗಿ ಉಳಿಸಿ / Print</button></div>
+</section>
+<div id="report">
+<section class="page cover"><div class="invocation">ಶ್ರೀ ಕುಲದೇವತಾ ಪ್ರಸನ್ನ</div><div><div class="navagraha">☉ ☽ ♂ ☿ ♃ ♀ ♄ ☊ ☋</div><h2>ಜಾತಕ ವರದಿ</h2><p id="coverName"></p><p id="coverBirth"></p></div><div class="contact">
+<label>ಹೆಸರು</label><input class="contact-input" id="priestName" type="text" placeholder="ಹೆಸರು ನಮೂದಿಸಿ">
+<label>ಪುರೋಹಿತರು / ಅರ್ಚಕರು</label><input class="contact-input" id="priestRole" type="text" placeholder="ಪುರೋಹಿತರು / ಅರ್ಚಕರು">
+<label>ವಿಳಾಸ</label><input class="contact-input" id="priestAddress" type="text" placeholder="ವಿಳಾಸ ನಮೂದಿಸಿ">
+<label>ಮೊಬೈಲ್ ಸಂಖ್ಯೆ</label><input class="contact-input" id="priestMobile" type="tel" placeholder="ಮೊಬೈಲ್ ಸಂಖ್ಯೆ">
+</div></section>
+<section class="page"><h2>2. ರಾಶಿ / ಲಗ್ನ ಕುಂಡಲಿ</h2><p id="p2"></p><div class="placeholder">ರಾಶಿ ಮತ್ತು ಲಗ್ನ ಚಕ್ರದ ನಿಖರ ಗಣಿತೀಯ ವಿವರಗಳು ಜ್ಯೋತಿಷ್ಯ ಎಂಜಿನ್ ಜೋಡಿಸಿದ ನಂತರ ಇಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ.</div></section>
+<section class="page"><h2>3. ನವಾಂಶ ಕುಂಡಲಿ (D9)</h2><div class="placeholder">ನವಾಂಶ ಚಕ್ರ ಮತ್ತು ಗ್ರಹಗಳ ಸ್ಥಾನ — ಗಣನಾ ಎಂಜಿನ್ ಅಗತ್ಯ.</div></section>
+<section class="page"><h2>4. ನವಗ್ರಹಗಳ ಸ್ಥಾನ</h2><div class="placeholder">ಸೂರ್ಯ, ಚಂದ್ರ, ಮಂಗಳ, ಬುಧ, ಗುರು, ಶುಕ್ರ, ಶನಿ, ರಾಹು ಮತ್ತು ಕೇತುಗಳ ನಿಖರ ಸ್ಥಾನಗಳು ಇಲ್ಲಿ ಬರುತ್ತವೆ.</div></section>
+<section class="page"><h2>5. ರಾಶಿ, ನಕ್ಷತ್ರ ಮತ್ತು ಪಾದ</h2><div class="placeholder">ಜನ್ಮ ರಾಶಿ, ಜನ್ಮ ನಕ್ಷತ್ರ, ಪಾದ ಮತ್ತು ನಾಮಾಕ್ಷರ — ನಿಖರ ಲೆಕ್ಕಾಚಾರದ ನಂತರ ತುಂಬಲಾಗುತ್ತದೆ.</div></section>
+<section class="page"><h2>6. ಮಹಾದಶೆ ಮತ್ತು ಅಂತರ್ಧಶೆ</h2><div class="placeholder">ವಿಂಶೋತ್ತರೀ ದಶಾ ವಿವರಗಳು — ನಕ್ಷತ್ರದ ಆಧಾರದ ನಿಖರ ಲೆಕ್ಕಾಚಾರದ ನಂತರ.</div></section>
+<section class="page"><h2>7. ವಿವಾಹ ಮತ್ತು ಕುಟುಂಬ</h2><div class="placeholder">ಪರಂಪರಾಗತ ಜ್ಯೋತಿಷ್ಯ ಪದ್ಧತಿಯ ಪ್ರಕಾರ ಪರಿಶೀಲನೆ ಮತ್ತು ವಿವರಣೆ ಇಲ್ಲಿ ಸೇರಿಸಬಹುದು.</div></section>
+<section class="page"><h2>8. ವಿದ್ಯಾಭ್ಯಾಸ, ಉದ್ಯೋಗ, ವ್ಯಾಪಾರ ಮತ್ತು ಹಣಕಾಸು</h2><div class="placeholder">ಜಾತಕದ ಗಣಿತೀಯ ವಿವರಗಳು ಲಭ್ಯವಾದ ನಂತರ ಸಾಮಾನ್ಯ ಜ್ಯೋತಿಷ್ಯ ವಿವರಣೆ ಇಲ್ಲಿ ಸೇರಿಸಲಾಗುತ್ತದೆ.</div></section>
+<section class="page"><h2>9. ದೋಷ ಪರಿಶೀಲನೆ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಪರಿಹಾರ</h2><div class="placeholder">ದೋಷಗಳ ಪರಿಶೀಲನೆ ಮತ್ತು ಸಂಪ್ರದಾಯಬದ್ಧ ಪರಿಹಾರಗಳ ವಿವರ — ನಿಖರ ಜಾತಕ ಪರಿಶೀಲನೆಯ ನಂತರ.</div></section>
+<section class="page"><h2>10. ಸಾರಾಂಶ ಮತ್ತು ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ</h2><p id="summary"></p><div class="placeholder">ಇದು ಮಾದರಿ ವರದಿ ಮಾತ್ರ. ನಿಖರ ಜಾತಕ ಗಣನೆ ಇಲ್ಲದೆ ಯಾವುದೇ ಗ್ರಹಸ್ಥಿತಿ ಅಥವಾ ಫಲಿತಾಂಶವನ್ನು ಖಚಿತವೆಂದು ಪರಿಗಣಿಸಬೇಡಿ.</div></section>
+</div>
+</main>
+<script>
+function makeReport(){
+ const name=document.getElementById('name').value.trim(),dob=document.getElementById('dob').value,tob=document.getElementById('tob').value,place=document.getElementById('place').value.trim();
+ if(!name||!dob||!tob||!place){alert('ದಯವಿಟ್ಟು ಹೆಸರು, ಜನ್ಮ ದಿನಾಂಕ, ಸಮಯ ಮತ್ತು ಸ್ಥಳ ನಮೂದಿಸಿ.');return}
+ document.getElementById('coverName').textContent='ಹೆಸರು: '+name;
+ document.getElementById('coverBirth').textContent='ಜನ್ಮ ದಿನಾಂಕ: '+dob+' | ಸಮಯ: '+tob+' | ಸ್ಥಳ: '+place;
+ document.getElementById('p2').textContent='ಜನ್ಮ ವಿವರಗಳು: '+name+' — '+dob+', '+tob+', '+place;
+ document.getElementById('summary').textContent=name+' ಅವರ ಜನ್ಮ ವಿವರಗಳನ್ನು ದಾಖಲಿಸಲಾಗಿದೆ. ಇದು ಜಾತಕ ವರದಿಯ ವಿನ್ಯಾಸ ಮಾದರಿ.';
+ document.getElementById('report').style.display='block';document.getElementById('report').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body></html>
